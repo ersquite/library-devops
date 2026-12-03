@@ -11,7 +11,7 @@ echo "Building and starting Library Management System..."
 docker compose up -d --build
 echo "Waiting for API health endpoint..."
 for attempt in {1..30}; do
-  if curl -fsS http://localhost:8000/health; then
+  if curl -fsS http://localhost:8001/health; then
     echo
     echo "Deployment successful."
     exit 0
